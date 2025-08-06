@@ -1,0 +1,111 @@
+  /* Custom animations and transitions */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.5); }
+            50% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.8); }
+            100% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.5); }
+        }
+        
+        .animate-fadeInUp { animation: fadeInUp 0.8s ease-out; }
+        .animate-slideInLeft { animation: slideInLeft 0.8s ease-out; }
+        .animate-slideInRight { animation: slideInRight 0.8s ease-out; }
+        .animate-bounce-custom { animation: bounce 2s infinite; }
+        .animate-pulse-custom { animation: pulse 2s infinite; }
+        .animate-rotate { animation: rotate 20s linear infinite; }
+        .animate-glow { animation: glow 2s ease-in-out infinite; }
+        
+        /* Dark mode toggle */
+        .dark-mode {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: white;
+        }
+        
+        /* Section-specific styles */
+        .home-section { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .about-section { background: linear-gradient(135deg, #3e2c8e 0%, #f5576c 100%); }
+        .skills-section { background: linear-gradient(135deg, #a8edea 0%, #302a2c 100%); }
+        .projects-section { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .education-section { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .internships-section { background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); }
+        .contact-section { background: linear-gradient(135deg, #ff9a9e 0%, #7e717a 100%); }
+        
+        /* Unique hover effects for each section */
+        .home-hover:hover { transform: scale(1.1) rotate(5deg); transition: all 0.3s ease; }
+        .about-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); transition: all 0.4s ease; }
+        .skills-hover:hover { transform: perspective(1000px) rotateX(10deg); transition: all 0.3s ease; }
+        .projects-hover:hover { transform: scale(1.05); filter: brightness(1.2); transition: all 0.3s ease; }
+        .education-hover:hover { transform: skewX(-5deg); transition: all 0.3s ease; }
+        .internships-hover:hover { transform: rotateY(10deg); transition: all 0.4s ease; }
+        .contact-hover:hover { transform: scale(1.02) translateZ(0); box-shadow: 0 0 30px rgba(255,255,255,0.3); transition: all 0.3s ease; }
+        
+        /* Skill progress bars */
+        .skill-bar {
+            width: 0%;
+            transition: width 2s ease-in-out;
+        }
+        
+        .skill-item:hover .skill-bar {
+            animation: pulse 1s infinite;
+        }
+        
+        /* Toggle switch */
+        .toggle-switch {
+            position: relative;
+            width: 60px;
+            height: 30px;
+            background: #ccc;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .toggle-switch.active {
+            background: #4facfe;
+        }
+        
+        .toggle-slider {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 24px;
+            height: 24px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .toggle-switch.active .toggle-slider {
+            transform: translateX(30px);
+        }
+   
